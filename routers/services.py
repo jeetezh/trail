@@ -1,5 +1,5 @@
 from fastapi import APIRouter, HTTPException
-from app.models.schemas import ServiceRequest, ServiceResponse
+from models.schemas import ServiceRequest, ServiceResponse
 from typing import List
 
 router = APIRouter()

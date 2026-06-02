@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.routers import users, services
+from routers import users, services
 
 app = FastAPI(
     title="My FastAPI Project",

@@ -1,5 +1,5 @@
 from fastapi import APIRouter, HTTPException
-from app.models.schemas import UserCreate, UserResponse
+from models.schemas import UserCreate, UserResponse
 from typing import List
 
 router = APIRouter()
